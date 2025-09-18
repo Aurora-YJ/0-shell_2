@@ -1,0 +1,17 @@
+[package]
+name = "shell"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "0-shell"
+path = "main.rs"
+
+[dependencies]
+chrono = "0.4.41"
+colored = "2.2.0"
+ctrlc = "3.4.7"
+dirs = "4.0.0"
+once_cell = "1.21.3"
+rustyline = "14.0"
+users = "0.11.0"
